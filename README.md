@@ -1,6 +1,10 @@
 # Garuda Kickoff — a 5 v 5 soccer game
 
-An original 2D canvas soccer game built for make.fun's "Make the best soccer game" bounty. Garuda FC (red) takes on Komodo FC (blue) in a two-minute match: pass, sprint, shoot, and shape a move instead of chasing the ball.
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/MediocreMindX/garuda-kickoff-v2/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/MediocreMindX/garuda-kickoff-v2/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+An original 2D canvas soccer game built for [make.fun's "Make the best soccer game" bounty](https://make.fun/bounty/best-soccer-game-20261207-1600). Garuda FC (red) takes on Komodo FC (blue) in a two-minute match: pass, sprint, shoot, and shape a move instead of chasing the ball.
 
 ## Play
 
